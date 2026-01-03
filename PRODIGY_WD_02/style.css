@@ -1,0 +1,85 @@
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  /* Deep charcoal gradient for a premium feel */
+  background: radial-gradient(circle at center, #1a1a2e 0%, #0f0f1a 100%);
+  color: #e0e0e0;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 50px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  width: 350px;
+}
+
+#display {
+  /* Using a monospace font so numbers stay perfectly aligned */
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 64px;
+  margin: 30px 0;
+  font-weight: 300;
+  color: #00f2ff; /* Neon cyan accent */
+  text-shadow: 0 0 20px rgba(0, 242, 255, 0.3);
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.buttons button {
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: #2a2a3d;
+  color: white;
+}
+
+/* Specific Button Hover Effects */
+#start { background: #00d166; color: #052e16; }
+#start:hover { background: #00ff7c; transform: translateY(-2px); }
+
+#pause { background: #facc15; color: #422006; }
+#pause:hover { background: #fde047; transform: translateY(-2px); }
+
+#reset { background: #ef4444; }
+#reset:hover { background: #f87171; transform: translateY(-2px); }
+
+#lap { background: #3b82f6; }
+#lap:hover { background: #60a5fa; transform: translateY(-2px); }
+
+#laps {
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+  max-height: 150px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #3b82f6 transparent;
+}
+
+#laps li {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+}
