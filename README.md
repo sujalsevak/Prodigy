@@ -21,4 +21,4 @@ These projects are lightweight and do not require any compilers or servers.
 
 Clone the Repository 
 And
-Open a Project: Navigate to any project folder and open index.html in your web browser. works...
+Open a Project: Navigate to any project folder and open index.html in your web browser.
